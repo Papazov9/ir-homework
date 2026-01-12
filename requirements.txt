@@ -1,0 +1,11 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+scikit-learn==1.5.1
+numpy==1.26.4
+readability-lxml==0.8.1
+lxml_html_clean>=0.1.1
+python-dateutil==2.9.0.post0
+dateparser==1.2.0
+flask==3.0.3
+streamlit==1.29.0
